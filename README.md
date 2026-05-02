@@ -1,7 +1,8 @@
 # Selenium Automation Framework
 
 ## 📌 Description
-This project is a test automation framework developed using Selenium WebDriver, Java, TestNG, and Maven.
+This project is a test automation framework developed using Selenium WebDriver, Java, TestNG, and Maven. 
+It supports data-driven testing using JSON files to manage test data dynamically.
 
 ## 🚀 Technologies Used
 - Java
